@@ -23,5 +23,7 @@
     android:fitsSystemWindows="true"
     android:layout_margin="16dp">
 
+    <!-- TODO: Add Place ID input, Get Details button, and response TextView -->
+
 </LinearLayout>
 

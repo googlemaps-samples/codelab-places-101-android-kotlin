@@ -23,5 +23,6 @@ class AutocompleteActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_autocomplete)
+        // TODO: Launch PlaceAutocomplete and fetch details for the selected prediction
     }
 }

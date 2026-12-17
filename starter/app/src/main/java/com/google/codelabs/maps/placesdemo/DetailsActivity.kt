@@ -23,5 +23,6 @@ class DetailsActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_details)
+        // TODO: Implement Place Details lookup using PlacesClient.awaitFetchPlace()
     }
 }

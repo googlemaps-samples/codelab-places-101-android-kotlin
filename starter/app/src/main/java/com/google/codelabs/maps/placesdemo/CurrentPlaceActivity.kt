@@ -23,5 +23,6 @@ class CurrentPlaceActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_current)
+        // TODO: Request location permission, search nearby places, and display the selected place on a map
     }
 }

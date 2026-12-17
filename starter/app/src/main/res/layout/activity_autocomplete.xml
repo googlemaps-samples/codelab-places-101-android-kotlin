@@ -22,4 +22,6 @@
     android:fitsSystemWindows="true"
     android:layout_margin="16dp">
 
+    <!-- TODO: Add Launch Autocomplete button and response TextView -->
+
 </LinearLayout>

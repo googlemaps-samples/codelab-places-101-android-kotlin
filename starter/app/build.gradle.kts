@@ -16,6 +16,7 @@
 
 plugins {
     alias(libs.plugins.android.application)
+    // TODO: Apply Secrets Gradle Plugin alias
 }
 
 android {
@@ -75,8 +76,11 @@ dependencies {
     // Provides the Espresso UI testing framework for instrumented Android tests
     androidTestImplementation(libs.androidx.espresso.core)
 
+    // TODO: Replace compileOnly dependencies with version catalog implementation dependencies
     // Pre-existing utility file StringUtil.kt is dependent on the Places SDK library
     compileOnly("com.google.android.libraries.places:places:6.0.2")
     // Pre-existing utility file StringUtil.kt is dependent on the Maps SDK library (LatLng)
     compileOnly("com.google.android.gms:play-services-maps:20.0.0")
 }
+
+// TODO: Add secrets { ... } configuration block

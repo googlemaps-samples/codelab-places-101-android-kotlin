@@ -18,6 +18,7 @@
 [versions]
 # Build-related plugins
 agp = "9.4.1"
+# TODO: Add Secrets Gradle Plugin version
 
 # AndroidX and UI
 coreKtx = "1.19.1"
@@ -26,6 +27,8 @@ activityKtx = "1.13.0"
 material = "1.14.0"
 constraintlayout = "2.2.2"
 lifecycleRuntimeKtx = "2.11.0"
+
+# TODO: Add Google Maps Platform (Places, Maps, Location) and Coroutines Play Services versions
 
 # Testing
 junit = "4.13.2"
@@ -41,6 +44,8 @@ material = { module = "com.google.android.material:material", version.ref = "mat
 androidx-constraintlayout = { module = "androidx.constraintlayout:constraintlayout", version.ref = "constraintlayout" }
 androidx-lifecycle-runtime-ktx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
 
+# TODO: Add Google Maps Platform (Places, Maps, Location) and Coroutines Play Services libraries
+
 # Testing libraries
 junit = { module = "junit:junit", version.ref = "junit" }
 androidx-test-ext-junit = { module = "androidx.test.ext:junit", version.ref = "androidxTestExtJunit" }
@@ -49,3 +54,4 @@ androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", vers
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
+# TODO: Add Secrets Gradle Plugin alias
