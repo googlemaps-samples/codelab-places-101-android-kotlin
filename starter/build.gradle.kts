@@ -15,15 +15,10 @@
  */
 
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
-buildscript {
-    dependencies {
-        // Add dependencies here
-    }
-}
-
 plugins {
     alias(libs.plugins.android.application) apply false
     alias(libs.plugins.android.library) apply false
+    // TODO: Add Secrets Gradle Plugin alias (apply false)
 }
 
 tasks.register<Delete>("clean") {

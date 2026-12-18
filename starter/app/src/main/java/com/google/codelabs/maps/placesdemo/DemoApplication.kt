@@ -21,6 +21,6 @@ import android.app.Application
 class DemoApplication : Application() {
     override fun onCreate() {
         super.onCreate()
-
+        // TODO: Initialize the Places SDK with your API key
     }
 }
