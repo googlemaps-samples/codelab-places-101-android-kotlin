@@ -17,7 +17,7 @@
 // [START places_101_kotlin_secrets_plugin]
 plugins {
     alias(libs.plugins.android.application)
-    id("com.google.android.libraries.mapsplatform.secrets-gradle-plugin")
+    alias(libs.plugins.secrets.gradle.plugin)
 }
 // [END places_101_kotlin_secrets_plugin]
 

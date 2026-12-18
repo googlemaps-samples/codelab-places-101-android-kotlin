@@ -15,18 +15,13 @@
  */
 
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
-// [START places_101_kotlin_secrets_classpath]
-buildscript {
-    dependencies {
-        classpath("com.google.android.libraries.mapsplatform.secrets-gradle-plugin:secrets-gradle-plugin:2.0.1")
-    }
-}
-// [END places_101_kotlin_secrets_classpath]
-
+// [START places_101_kotlin_secrets_root_plugins]
 plugins {
     alias(libs.plugins.android.application) apply false
     alias(libs.plugins.android.library) apply false
+    alias(libs.plugins.secrets.gradle.plugin) apply false
 }
+// [END places_101_kotlin_secrets_root_plugins]
 
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
