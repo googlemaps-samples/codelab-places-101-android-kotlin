@@ -19,12 +19,24 @@ package com.google.codelabs.maps.placesdemo
 import org.junit.Test
 
 /**
- * Unit tests verifying the starter [Demo] configuration.
+ * Unit tests verifying the starter [Demo] pre-wired stub entries and resource references.
  */
 class DemoTest {
 
     @Test
-    fun demoEnum_startsEmptyInStarter() {
-        check(Demo.values().isEmpty())
+    fun demoEnum_containsPrewiredStarterDemos() {
+        val demos = Demo.values()
+        check(
+            demos.size == 3 &&
+                Demo.DETAILS_FRAGMENT_DEMO.activity == DetailsActivity::class.java &&
+                Demo.DETAILS_FRAGMENT_DEMO.title == R.string.details_demo_title &&
+                Demo.DETAILS_FRAGMENT_DEMO.description == R.string.details_demo_description &&
+                Demo.AUTOCOMPLETE_FRAGMENT_DEMO.activity == AutocompleteActivity::class.java &&
+                Demo.AUTOCOMPLETE_FRAGMENT_DEMO.title == R.string.autocomplete_fragment_demo_title &&
+                Demo.AUTOCOMPLETE_FRAGMENT_DEMO.description == R.string.autocomplete_fragment_demo_description &&
+                Demo.CURRENT_FRAGMENT_DEMO.activity == CurrentPlaceActivity::class.java &&
+                Demo.CURRENT_FRAGMENT_DEMO.title == R.string.current_demo_title &&
+                Demo.CURRENT_FRAGMENT_DEMO.description == R.string.current_demo_description
+        )
     }
 }

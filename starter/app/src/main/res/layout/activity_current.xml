@@ -22,4 +22,6 @@
     android:fitsSystemWindows="true"
     android:layout_margin="16dp">
 
+    <!-- TODO: Add Get Current Place button, response TextView, and map fragment -->
+
 </LinearLayout>

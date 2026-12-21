@@ -19,6 +19,9 @@
 # Build-related plugins
 agp = "9.4.1"
 kotlin = "2.4.21"
+# [START places_101_kotlin_toml_secrets_version]
+secretsGradlePlugin = "2.0.1"
+# [END places_101_kotlin_toml_secrets_version]
 
 # AndroidX and UI
 coreKtx = "1.19.1"
@@ -29,15 +32,21 @@ constraintlayout = "2.2.2"
 lifecycleRuntimeKtx = "2.11.0"
 
 # Google Maps Platform and Coroutines
+# [START places_101_kotlin_toml_places_versions]
 places = "6.0.2"
+# [START_EXCLUDE]
+# [START places_101_kotlin_toml_maps_version]
 playServicesMaps = "20.0.0"
+# [END places_101_kotlin_toml_maps_version]
+# [END_EXCLUDE]
 playServicesLocation = "21.4.0"
 coroutinesPlayServices = "1.11.0"
+# [END places_101_kotlin_toml_places_versions]
 
 # Testing
 junit = "4.13.2"
 robolectric = "4.17"
-mapsTesting = "1.0.0-rc01"
+mapsTesting = "1.0.0"
 androidxTestExtJunit = "1.3.0"
 espressoCore = "3.7.0"
 
@@ -51,10 +60,16 @@ androidx-constraintlayout = { module = "androidx.constraintlayout:constraintlayo
 androidx-lifecycle-runtime-ktx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
 
 # Google Maps Platform and Coroutines libraries
+# [START places_101_kotlin_toml_places_libraries]
 places = { module = "com.google.android.libraries.places:places", version.ref = "places" }
+# [START_EXCLUDE]
+# [START places_101_kotlin_toml_maps_library]
 play-services-maps = { module = "com.google.android.gms:play-services-maps", version.ref = "playServicesMaps" }
+# [END places_101_kotlin_toml_maps_library]
+# [END_EXCLUDE]
 play-services-location = { module = "com.google.android.gms:play-services-location", version.ref = "playServicesLocation" }
 kotlinx-coroutines-play-services = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-play-services", version.ref = "coroutinesPlayServices" }
+# [END places_101_kotlin_toml_places_libraries]
 
 # Testing libraries
 junit = { module = "junit:junit", version.ref = "junit" }
@@ -67,3 +82,6 @@ androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", vers
 android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
 kotlin-power-assert = { id = "org.jetbrains.kotlin.plugin.power-assert", version.ref = "kotlin" }
+# [START places_101_kotlin_toml_secrets_plugin]
+secrets-gradle-plugin = { id = "com.google.android.libraries.mapsplatform.secrets-gradle-plugin", version.ref = "secretsGradlePlugin" }
+# [END places_101_kotlin_toml_secrets_plugin]

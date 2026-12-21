@@ -19,12 +19,12 @@ package com.google.codelabs.maps.placesdemo
 import com.google.android.gms.maps.CameraUpdateFactory
 import com.google.android.gms.maps.model.LatLng
 import com.google.android.gms.maps.model.MarkerOptions
-import com.google.maps.android.robolectric.annotation.EnableMapsShadows
-import com.google.maps.android.robolectric.ktx.cameraTarget
-import com.google.maps.android.robolectric.ktx.cameraZoom
-import com.google.maps.android.robolectric.ktx.markers
-import com.google.maps.android.robolectric.ktx.visibleBounds
-import com.google.maps.android.robolectric.ktx.withTestMap
+import com.google.maps.android.robolectric.MapsRobolectricTestRunner
+import com.google.maps.android.robolectric.cameraTarget
+import com.google.maps.android.robolectric.cameraZoom
+import com.google.maps.android.robolectric.markers
+import com.google.maps.android.robolectric.visibleBounds
+import com.google.maps.android.robolectric.withTestMap
 import com.google.maps.android.robolectric.powerassert.assertMap
 import com.google.maps.android.robolectric.powerassert.assertMarker
 import com.google.maps.android.robolectric.powerassert.contains
@@ -33,7 +33,6 @@ import com.google.maps.android.robolectric.powerassert.isInfoWindowShownFor
 import com.google.maps.android.robolectric.powerassert.meters
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
@@ -41,10 +40,9 @@ import org.robolectric.annotation.GraphicsMode
  * Headless JVM Robolectric tests verifying the `android-maps-testing` (`:robolectric-testing`)
  * map harness and Kotlin Power-Assert assertions in the starter project.
  */
-@RunWith(RobolectricTestRunner::class)
+@RunWith(MapsRobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [34])
-@EnableMapsShadows
 class MapHarnessTest {
 
     private val sydneyOperaHouse = LatLng(-33.8567844, 151.2152967)
