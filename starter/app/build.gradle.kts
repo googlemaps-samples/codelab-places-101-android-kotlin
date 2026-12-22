@@ -83,11 +83,7 @@ dependencies {
     // Provides the Espresso UI testing framework for instrumented Android tests
     androidTestImplementation(libs.androidx.espresso.core)
 
-    // TODO: Replace compileOnly dependencies with version catalog implementation dependencies
-    // Pre-existing utility file StringUtil.kt is dependent on the Places SDK library
-    compileOnly("com.google.android.libraries.places:places:6.0.2")
-    // Pre-existing utility file StringUtil.kt is dependent on the Maps SDK library (LatLng)
-    compileOnly("com.google.android.gms:play-services-maps:20.0.0")
+    // TODO: Add Google Maps Platform implementation dependencies from the version catalog
 }
 
 // TODO: Add secrets { ... } configuration block
