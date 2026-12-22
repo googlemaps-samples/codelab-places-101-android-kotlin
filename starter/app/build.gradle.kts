@@ -78,10 +78,6 @@ dependencies {
     testImplementation(libs.robolectric)
     // Provides Google Maps SDK Robolectric shadows and Kotlin Power-Assert test extensions
     testImplementation(libs.maps.testing.robolectric)
-    // Provides Places SDK classes on the local unit test runtime classpath in the starter project
-    testImplementation("com.google.android.libraries.places:places:6.0.2")
-    // Provides Maps SDK classes on the local unit test runtime classpath in the starter project
-    testImplementation("com.google.android.gms:play-services-maps:20.0.0")
     // Provides AndroidX JUnit extensions for instrumented tests
     androidTestImplementation(libs.androidx.test.ext.junit)
     // Provides the Espresso UI testing framework for instrumented Android tests
