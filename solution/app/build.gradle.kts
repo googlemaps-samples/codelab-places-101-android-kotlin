@@ -22,7 +22,7 @@ plugins {
     // [START_EXCLUDE]
     alias(libs.plugins.kotlin.power.assert)
     // [END_EXCLUDE]
-    id("com.google.android.libraries.mapsplatform.secrets-gradle-plugin")
+    alias(libs.plugins.secrets.gradle.plugin)
 }
 // [END places_101_kotlin_secrets_plugin]
 

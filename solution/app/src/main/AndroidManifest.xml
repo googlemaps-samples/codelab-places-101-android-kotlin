@@ -50,14 +50,8 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <!-- [START places_101_kotlin_manifest_details_activity] -->
         <activity android:name=".DetailsActivity" android:label="@string/details_demo_title" />
-        <!-- [END places_101_kotlin_manifest_details_activity] -->
-        <!-- [START places_101_kotlin_manifest_autocomplete_activity] -->
         <activity android:name=".AutocompleteActivity" android:label="@string/autocomplete_fragment_demo_title" />
-        <!-- [END places_101_kotlin_manifest_autocomplete_activity] -->
-        <!-- [START places_101_kotlin_manifest_current_activity] -->
         <activity android:name=".CurrentPlaceActivity" android:label="@string/current_demo_title" />
-        <!-- [END places_101_kotlin_manifest_current_activity] -->
     </application>
 </manifest>

@@ -16,15 +16,13 @@
 
 package com.google.codelabs.maps.placesdemo
 
-import org.junit.Test
+import android.os.Bundle
+import androidx.appcompat.app.AppCompatActivity
 
-/**
- * Unit tests verifying the starter [Demo] configuration.
- */
-class DemoTest {
-
-    @Test
-    fun demoEnum_startsEmptyInStarter() {
-        check(Demo.values().isEmpty())
+class CurrentPlaceActivity : AppCompatActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_current)
+        // TODO: Request location permission, search nearby places, and display the selected place on a map
     }
 }

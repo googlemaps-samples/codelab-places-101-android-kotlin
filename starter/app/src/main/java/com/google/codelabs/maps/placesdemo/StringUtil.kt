@@ -16,14 +16,17 @@
 
 package com.google.codelabs.maps.placesdemo
 
-import com.google.android.gms.maps.model.LatLng
-import com.google.android.libraries.places.api.model.Place
-import com.google.android.libraries.places.api.net.FetchPlaceResponse
-import com.google.android.libraries.places.api.net.SearchNearbyResponse
+// TODO: Uncomment these imports once you add the Places and Maps SDK dependencies
+// import com.google.android.gms.maps.model.LatLng
+// import com.google.android.libraries.places.api.model.Place
+// import com.google.android.libraries.places.api.net.FetchPlaceResponse
+// import com.google.android.libraries.places.api.net.SearchNearbyResponse
 
 internal const val FIELD_SEPARATOR = "\n\t"
 internal const val RESULT_SEPARATOR = "\n---\n\t"
 
+// TODO: Uncomment these formatting helpers once you add the Places and Maps SDK dependencies
+/*
 fun FetchPlaceResponse.prettyPrint(): String {
     val response = this
 
@@ -66,3 +69,4 @@ internal fun prettyPrintAutocompleteWidget(place: Place, raw: Boolean): String {
 private fun LatLng.prettyPrint() = "$latitude, $longitude"
 
 private fun Place.prettyPrint() = "$displayName ($id) is located at ${location?.prettyPrint()} ($formattedAddress)"
+*/

@@ -19,6 +19,7 @@ import org.jetbrains.kotlin.gradle.ExperimentalKotlinGradlePluginApi
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.power.assert)
+    // TODO: Apply Secrets Gradle Plugin alias
 }
 
 android {
@@ -77,20 +78,15 @@ dependencies {
     testImplementation(libs.robolectric)
     // Provides Google Maps SDK Robolectric shadows and Kotlin Power-Assert test extensions
     testImplementation(libs.maps.testing.robolectric)
-    // Provides Places SDK classes on the local unit test runtime classpath in the starter project
-    testImplementation(libs.places)
-    // Provides Maps SDK classes on the local unit test runtime classpath in the starter project
-    testImplementation(libs.play.services.maps)
     // Provides AndroidX JUnit extensions for instrumented tests
     androidTestImplementation(libs.androidx.test.ext.junit)
     // Provides the Espresso UI testing framework for instrumented Android tests
     androidTestImplementation(libs.androidx.espresso.core)
 
-    // Pre-existing utility file StringUtil.kt is dependent on the Places SDK library
-    compileOnly(libs.places)
-    // Pre-existing utility file StringUtil.kt is dependent on the Maps SDK library (LatLng)
-    compileOnly(libs.play.services.maps)
+    // TODO: Add Google Maps Platform implementation dependencies from the version catalog
 }
+
+// TODO: Add secrets { ... } configuration block
 
 @OptIn(ExperimentalKotlinGradlePluginApi::class)
 powerAssert {
