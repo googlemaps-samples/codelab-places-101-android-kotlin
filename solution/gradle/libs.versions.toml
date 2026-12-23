@@ -17,26 +17,26 @@
 
 [versions]
 # Build-related plugins
-agp = "9.4.1"
-kotlin = "2.4.21"
+agp = "9.5.3"
+kotlin = "2.5.0"
 # [START places_101_kotlin_toml_secrets_version]
 secretsGradlePlugin = "2.0.1"
 # [END places_101_kotlin_toml_secrets_version]
 
 # AndroidX and UI
-coreKtx = "1.19.1"
+coreKtx = "1.20.0"
 appcompat = "1.8.0"
-activityKtx = "1.13.0"
+activityKtx = "1.13.1"
 material = "1.14.0"
 constraintlayout = "2.2.2"
-lifecycleRuntimeKtx = "2.11.0"
+lifecycleRuntimeKtx = "2.11.1"
 
 # Google Maps Platform and Coroutines
 # [START places_101_kotlin_toml_places_versions]
-places = "6.0.2"
+places = "6.1.0"
 # [START_EXCLUDE]
 # [START places_101_kotlin_toml_maps_version]
-playServicesMaps = "20.0.0"
+playServicesMaps = "20.1.0"
 # [END places_101_kotlin_toml_maps_version]
 # [END_EXCLUDE]
 playServicesLocation = "21.4.0"
@@ -45,7 +45,7 @@ coroutinesPlayServices = "1.11.0"
 
 # Testing
 junit = "4.13.2"
-robolectric = "4.17"
+robolectric = "4.18.1"
 mapsTesting = "1.0.0"
 androidxTestExtJunit = "1.3.0"
 espressoCore = "3.7.0"
